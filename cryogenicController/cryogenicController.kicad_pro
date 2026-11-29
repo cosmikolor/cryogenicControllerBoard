@@ -76,7 +76,20 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "lib_footprint_mismatch|193599999|162117019|33b44559-bf53-4192-bf95-0ac988842c00|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "lib_footprint_mismatch|207200000|142800001|4e4f02fe-bda8-4303-912d-49b3d2cabed7|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "silk_edge_clearance|234601188|181250000|145ab492-538a-43c2-b328-266336f7c86c|8f68ab0b-eaec-4d84-a82d-82d47aa98b9d",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
